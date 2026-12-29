@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TikTok Shop Booster - videos prontos e personalizados para impulsionar suas vendas no TikTok Shop.">
+  <title>TikTok Shop Booster - R$49,90/mês</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <style>
+    .hero-bg {
+      background: linear-gradient(135deg, #000000, #1a1a2e);
+    }
+    .card-hover:hover {
+      transform: translateY(-10px);
+      transition: all 0.4s;
+    }
+    .price-card {
+      border: 3px solid #00ff88;
+      box-shadow: 0 0 30px rgba(0, 255, 136, 0.3);
+    }
+  </style>
+</head>
+<body class="bg-zinc-950 text-white font-sans">
+  <main>
+    <section class="hero-bg py-24 text-center">
+      <div class="max-w-5xl mx-auto px-6">
+        <h1 class="text-6xl font-bold mb-6">TikTok Shop Booster</h1>
+        <p class="text-3xl text-emerald-400 font-semibold mb-8">Transforme seu TikTok em uma máquina de vendas</p>
+        <div class="bg-zinc-900 rounded-3xl p-10 max-w-md mx-auto price-card">
+          <p class="text-emerald-400 text-sm font-bold tracking-widest">ASSINATURA MENSAL</p>
+          <p class="text-7xl font-bold mt-4 mb-2">R$49,90</p>
+          <p class="text-zinc-400">por mês • Cancela quando quiser</p>
+          <button type="button" onclick="buyNow()" class="mt-10 w-full bg-emerald-500 hover:bg-emerald-600 text-black font-bold text-2xl py-6 rounded-2xl transition-all active:scale-95">
+            QUERO COMEÇAR AGORA
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 bg-zinc-900">
+      <div class="max-w-6xl mx-auto px-6">
+        <h2 class="text-4xl font-bold text-center mb-16">O que você recebe todo mês:</h2>
+        <div class="grid md:grid-cols-2 gap-10">
+          <div class="bg-zinc-800 p-8 rounded-3xl card-hover">
+            <i class="fa-solid fa-video text-5xl text-emerald-400 mb-6"></i>
+            <h3 class="text-2xl font-bold mb-4">Pack com +50 Vídeos Prontos</h3>
+            <p class="text-zinc-400">Vídeos já editados com produtos em alta no TikTok Shop. Basta colocar seu link de afiliado ou loja.</p>
+          </div>
+          <div class="bg-zinc-800 p-8 rounded-3xl card-hover">
+            <i class="fa-solid fa-calendar-week text-5xl text-emerald-400 mb-6"></i>
+            <h3 class="text-2xl font-bold mb-4">5 Vídeos Personalizados por Semana</h3>
+            <p class="text-zinc-400">Você escolhe 1 produto por semana e nós criamos 5 vídeos novos toda semana com seu estilo.</p>
+          </div>
+        </div>
+        <div class="mt-12 text-center">
+          <p class="text-emerald-400 text-2xl font-semibold">Tudo isso por apenas R$ 49,90 por mês</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20">
+      <div class="max-w-5xl mx-auto px-6">
+        <h2 class="text-4xl font-bold text-center mb-16">Como funciona?</h2>
+        <div class="grid md:grid-cols-3 gap-8">
+          <div class="text-center">
+            <div class="w-20 h-20 bg-emerald-500 text-black rounded-full flex items-center justify-center mx-auto text-3xl font-bold">1</div>
+            <h4 class="mt-6 font-bold text-xl">Assine por R$49,90</h4>
+            <p class="text-zinc-400 mt-3">Acesso imediato ao pack inicial com dezenas de vídeos.</p>
+          </div>
+          <div class="text-center">
+            <div class="w-20 h-20 bg-emerald-500 text-black rounded-full flex items-center justify-center mx-auto text-3xl font-bold">2</div>
+            <h4 class="mt-6 font-bold text-xl">Escolha seu produto</h4>
+            <p class="text-zinc-400 mt-3">Todo domingo você escolhe 1 produto que quer vender na semana.</p>
+          </div>
+          <div class="text-center">
+            <div class="w-20 h-20 bg-emerald-500 text-black rounded-full flex items-center justify-center mx-auto text-3xl font-bold">3</div>
+            <h4 class="mt-6 font-bold text-xl">Receba 5 vídeos novos</h4>
+            <p class="text-zinc-400 mt-3">Nós criamos e te entregamos 5 vídeos otimizados para o TikTok Shop.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-emerald-600 py-20 text-center">
+      <div class="max-w-2xl mx-auto px-6">
+        <h2 class="text-5xl font-bold mb-6">Pronto para explodir suas vendas no TikTok?</h2>
+        <p class="text-2xl mb-10">Comece hoje mesmo por apenas R$ 49,90/mês</p>
+        <button type="button" onclick="buyNow()" class="bg-black text-white text-3xl font-bold px-16 py-8 rounded-3xl hover:bg-zinc-900 transition-all active:scale-95">
+          QUERO ASSINAR AGORA
+        </button>
+        <p class="mt-8 text-sm opacity-75">Pagamento seguro • Acesso imediato • Cancelamento fácil</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-black py-12 text-center text-zinc-500">
+    <p>© 2026 TikTok Shop Booster • Todos os direitos reservados</p>
+  </footer>
+
+  <script>
+    function buyNow() {
+      alert("O link de pagamento ainda não foi configurado.");
+    }
+
+    document.addEventListener("scroll", () => {
+      document.querySelectorAll(".card-hover").forEach((el) => {
+        if (el.getBoundingClientRect().top < window.innerHeight * 0.8) {
+          el.style.opacity = "1";
+        }
+      });
+    });
+  </script>
+</body>
+</html>
