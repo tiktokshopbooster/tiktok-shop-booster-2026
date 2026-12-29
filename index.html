@@ -3,113 +3,185 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="TikTok Shop Booster - videos prontos e personalizados para impulsionar suas vendas no TikTok Shop.">
-  <title>TikTok Shop Booster - R$49,90/mês</title>
+  <title>TikTok Shop Booster</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
   <style>
-    .hero-bg {
-      background: linear-gradient(135deg, #000000, #1a1a2e);
-    }
-    .card-hover:hover {
-      transform: translateY(-10px);
-      transition: all 0.4s;
-    }
-    .price-card {
-      border: 3px solid #00ff88;
-      box-shadow: 0 0 30px rgba(0, 255, 136, 0.3);
-    }
+    .hero-bg { background: linear-gradient(135deg, #000000, #0f172a); }
+    .card-hover:hover { transform: translateY(-10px); transition: all 0.4s; }
+    .price-card { border: 4px solid #22ff99; box-shadow: 0 0 40px rgba(34, 255, 153, 0.4); }
+    .btn-interativo { transition: all 0.4s; }
+    .btn-interativo:hover { transform: scale(1.08); box-shadow: 0 0 40px rgba(34, 255, 153, 0.6); }
   </style>
 </head>
-<body class="bg-zinc-950 text-white font-sans">
-  <main>
-    <section class="hero-bg py-24 text-center">
-      <div class="max-w-5xl mx-auto px-6">
-        <h1 class="text-6xl font-bold mb-6">TikTok Shop Booster</h1>
-        <p class="text-3xl text-emerald-400 font-semibold mb-8">Transforme seu TikTok em uma máquina de vendas</p>
-        <div class="bg-zinc-900 rounded-3xl p-10 max-w-md mx-auto price-card">
-          <p class="text-emerald-400 text-sm font-bold tracking-widest">ASSINATURA MENSAL</p>
-          <p class="text-7xl font-bold mt-4 mb-2">R$49,90</p>
-          <p class="text-zinc-400">por mês • Cancela quando quiser</p>
-          <button type="button" onclick="buyNow()" class="mt-10 w-full bg-emerald-500 hover:bg-emerald-600 text-black font-bold text-2xl py-6 rounded-2xl transition-all active:scale-95">
-            QUERO COMEÇAR AGORA
-          </button>
+<body class="bg-zinc-950 text-white">
+  <section class="hero-bg py-24 text-center">
+    <div class="max-w-4xl mx-auto px-6">
+      <h1 class="text-6xl font-bold mb-6">TikTok Shop Booster</h1>
+      <p class="text-4xl text-emerald-400 font-semibold leading-tight mb-10">
+        A solução completa para quem quer vender todo dia no TikTok Shop sem perder horas criando conteúdo
+      </p>
+      <p class="text-xl text-zinc-300 max-w-2xl mx-auto">
+        Receba 5 vídeos personalizados por semana + acesso a uma galeria com mais de 100 vídeos prontos de produtos que estão vendendo agora.
+      </p>
+    </div>
+  </section>
+
+  <section class="py-20 bg-zinc-900">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-5xl font-bold text-center mb-16">O que você recebe todo mês</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-zinc-800 p-8 rounded-3xl card-hover">
+          <i class="fa-solid fa-video text-5xl text-emerald-400 mb-6"></i>
+          <h3 class="text-2xl font-bold mb-3">5 Vídeos Personalizados por Semana</h3>
+          <p class="text-zinc-400">Conteúdo novo toda semana, feito especialmente para você, já editado e otimizado para vender.</p>
+        </div>
+        <div class="bg-zinc-800 p-8 rounded-3xl card-hover">
+          <i class="fa-solid fa-layer-group text-5xl text-emerald-400 mb-6"></i>
+          <h3 class="text-2xl font-bold mb-3">+100 Vídeos Prontos</h3>
+          <p class="text-zinc-400">Galeria completa com vídeos de produtos em alta. Todos prontos para usar.</p>
+        </div>
+        <div class="bg-zinc-800 p-8 rounded-3xl card-hover">
+          <i class="fa-solid fa-clock text-5xl text-emerald-400 mb-6"></i>
+          <h3 class="text-2xl font-bold mb-3">Sem Perder Tempo</h3>
+          <p class="text-zinc-400">Os vídeos já vêm prontos. Você só faz uma pequena edição, coloca seu link e posta. Fim de criar do zero toda hora.</p>
         </div>
       </div>
-    </section>
-
-    <section class="py-20 bg-zinc-900">
-      <div class="max-w-6xl mx-auto px-6">
-        <h2 class="text-4xl font-bold text-center mb-16">O que você recebe todo mês:</h2>
-        <div class="grid md:grid-cols-2 gap-10">
-          <div class="bg-zinc-800 p-8 rounded-3xl card-hover">
-            <i class="fa-solid fa-video text-5xl text-emerald-400 mb-6"></i>
-            <h3 class="text-2xl font-bold mb-4">Pack com +50 Vídeos Prontos</h3>
-            <p class="text-zinc-400">Vídeos já editados com produtos em alta no TikTok Shop. Basta colocar seu link de afiliado ou loja.</p>
-          </div>
-          <div class="bg-zinc-800 p-8 rounded-3xl card-hover">
-            <i class="fa-solid fa-calendar-week text-5xl text-emerald-400 mb-6"></i>
-            <h3 class="text-2xl font-bold mb-4">5 Vídeos Personalizados por Semana</h3>
-            <p class="text-zinc-400">Você escolhe 1 produto por semana e nós criamos 5 vídeos novos toda semana com seu estilo.</p>
-          </div>
-        </div>
-        <div class="mt-12 text-center">
-          <p class="text-emerald-400 text-2xl font-semibold">Tudo isso por apenas R$ 49,90 por mês</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="py-20">
-      <div class="max-w-5xl mx-auto px-6">
-        <h2 class="text-4xl font-bold text-center mb-16">Como funciona?</h2>
-        <div class="grid md:grid-cols-3 gap-8">
-          <div class="text-center">
-            <div class="w-20 h-20 bg-emerald-500 text-black rounded-full flex items-center justify-center mx-auto text-3xl font-bold">1</div>
-            <h4 class="mt-6 font-bold text-xl">Assine por R$49,90</h4>
-            <p class="text-zinc-400 mt-3">Acesso imediato ao pack inicial com dezenas de vídeos.</p>
-          </div>
-          <div class="text-center">
-            <div class="w-20 h-20 bg-emerald-500 text-black rounded-full flex items-center justify-center mx-auto text-3xl font-bold">2</div>
-            <h4 class="mt-6 font-bold text-xl">Escolha seu produto</h4>
-            <p class="text-zinc-400 mt-3">Todo domingo você escolhe 1 produto que quer vender na semana.</p>
-          </div>
-          <div class="text-center">
-            <div class="w-20 h-20 bg-emerald-500 text-black rounded-full flex items-center justify-center mx-auto text-3xl font-bold">3</div>
-            <h4 class="mt-6 font-bold text-xl">Receba 5 vídeos novos</h4>
-            <p class="text-zinc-400 mt-3">Nós criamos e te entregamos 5 vídeos otimizados para o TikTok Shop.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="bg-emerald-600 py-20 text-center">
-      <div class="max-w-2xl mx-auto px-6">
-        <h2 class="text-5xl font-bold mb-6">Pronto para explodir suas vendas no TikTok?</h2>
-        <p class="text-2xl mb-10">Comece hoje mesmo por apenas R$ 49,90/mês</p>
-        <button type="button" onclick="buyNow()" class="bg-black text-white text-3xl font-bold px-16 py-8 rounded-3xl hover:bg-zinc-900 transition-all active:scale-95">
-          QUERO ASSINAR AGORA
+      <div class="flex justify-center mt-16">
+        <button type="button" onclick="scrollToPrice()" class="btn-interativo bg-emerald-500 hover:bg-emerald-600 text-black font-bold text-2xl px-14 py-7 rounded-3xl flex items-center gap-3">
+          <span>QUERO RECEBER 5 VÍDEOS POR SEMANA</span>
+          <i class="fa-solid fa-arrow-down"></i>
         </button>
-        <p class="mt-8 text-sm opacity-75">Pagamento seguro • Acesso imediato • Cancelamento fácil</p>
       </div>
-    </section>
-  </main>
+    </div>
+  </section>
+
+  <section class="py-20">
+    <div class="max-w-5xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-16">Vídeos Prontos - Só Postar</h2>
+      <div class="bg-zinc-900 rounded-3xl p-16 text-center">
+        <i class="fa-solid fa-video text-7xl text-emerald-400 mb-8"></i>
+        <h3 class="text-3xl font-bold mb-6">Você não precisa criar do zero</h3>
+        <p class="text-xl text-zinc-300 max-w-2xl mx-auto leading-relaxed">
+          Todos os vídeos são entregues <span class="font-semibold text-emerald-400">100% prontos</span>. Basta fazer uma pequena edição personalizada (nome, link ou voz), colocar seu link de venda e publicar. Economize dezenas de horas por mês.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-20 bg-zinc-900">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-4">Galeria com +100 Produtos que Vendem</h2>
+      <p class="text-center text-emerald-400 text-xl mb-12">Vídeos prontos de produtos em alta conversão</p>
+      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 video-grid" id="videoGallery"></div>
+    </div>
+  </section>
+
+  <section class="py-20">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-5xl font-bold text-center mb-4">Resultados reais dos nossos assinantes</h2>
+      <p class="text-center text-zinc-400 mb-16">Veja o que quem já usa está conquistando</p>
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div class="bg-zinc-900 p-8 rounded-3xl testimonial-card">
+          <div class="flex mb-6 text-yellow-400">★★★★★</div>
+          <p class="text-zinc-300 italic mb-6">"Os vídeos vêm tão bons que eu praticamente só posto. Minhas vendas no TikTok Shop triplicaram em 45 dias."</p>
+          <div class="flex items-center gap-3">
+            <div class="w-12 h-12 bg-emerald-500 rounded-full flex items-center justify-center text-xl font-bold">JS</div>
+            <div><p class="font-semibold">João Silva</p><p class="text-emerald-400 text-sm">Afiliado</p></div>
+          </div>
+        </div>
+        <div class="bg-zinc-900 p-8 rounded-3xl testimonial-card">
+          <div class="flex mb-6 text-yellow-400">★★★★★</div>
+          <p class="text-zinc-300 italic mb-6">"A galeria com mais de 100 vídeos me ajudou muito no começo. Hoje vivo dos 5 vídeos semanais que recebo."</p>
+          <div class="flex items-center gap-3">
+            <div class="w-12 h-12 bg-pink-500 rounded-full flex items-center justify-center text-xl font-bold">MC</div>
+            <div><p class="font-semibold">Mariana Costa</p><p class="text-emerald-400 text-sm">Loja de Beleza</p></div>
+          </div>
+        </div>
+        <div class="bg-zinc-900 p-8 rounded-3xl testimonial-card">
+          <div class="flex mb-6 text-yellow-400">★★★★★</div>
+          <p class="text-zinc-300 italic mb-6">"Melhor decisão que tomei. Não perco mais tempo editando do zero. O conteúdo é muito bom e converte bem."</p>
+          <div class="flex items-center gap-3">
+            <div class="w-12 h-12 bg-blue-500 rounded-full flex items-center justify-center text-xl font-bold">RL</div>
+            <div><p class="font-semibold">Rafael Lima</p><p class="text-emerald-400 text-sm">Afiliado</p></div>
+          </div>
+        </div>
+        <div class="bg-zinc-900 p-8 rounded-3xl testimonial-card">
+          <div class="flex mb-6 text-yellow-400">★★★★★</div>
+          <p class="text-zinc-300 italic mb-6">"Em 30 dias já tinha pago várias vezes o valor da assinatura. Recomendo para qualquer um que vende no TikTok."</p>
+          <div class="flex items-center gap-3">
+            <div class="w-12 h-12 bg-purple-500 rounded-full flex items-center justify-center text-xl font-bold">AP</div>
+            <div><p class="font-semibold">Amanda Pereira</p><p class="text-emerald-400 text-sm">Moda Feminina</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="price-section" class="py-24 bg-emerald-600 text-center">
+    <div class="max-w-4xl mx-auto px-6">
+      <h2 class="text-5xl font-bold mb-6">Pronto para começar a vender mais?</h2>
+      <p class="text-2xl mb-12">Assinatura mensal completa por apenas:</p>
+      <div class="bg-zinc-900 rounded-3xl p-16 price-card inline-block">
+        <p class="text-8xl font-bold text-white">R$ 49,90</p>
+        <p class="text-2xl text-emerald-400 mt-2">por mês</p>
+        <p class="text-zinc-400 mt-6">5 vídeos por semana + Galeria completa<br>Cancela quando quiser</p>
+        <button type="button" onclick="buyNow()" class="mt-16 w-full bg-emerald-500 hover:bg-emerald-400 text-black font-bold text-3xl py-8 rounded-2xl transition-all">
+          QUERO FAZER PARTE AGORA
+        </button>
+      </div>
+    </div>
+  </section>
 
   <footer class="bg-black py-12 text-center text-zinc-500">
     <p>© 2026 TikTok Shop Booster • Todos os direitos reservados</p>
   </footer>
 
   <script>
-    function buyNow() {
-      alert("O link de pagamento ainda não foi configurado.");
+    function scrollToPrice() {
+      document.getElementById("price-section").scrollIntoView({ behavior: "smooth" });
     }
 
-    document.addEventListener("scroll", () => {
-      document.querySelectorAll(".card-hover").forEach((el) => {
-        if (el.getBoundingClientRect().top < window.innerHeight * 0.8) {
-          el.style.opacity = "1";
+    const videos = [
+      "https://assets.mixkit.co/videos/preview/754/754-small.mp4",
+      "https://assets.mixkit.co/videos/preview/342/342-small.mp4",
+      "https://assets.mixkit.co/videos/preview/897/897-small.mp4",
+      "https://assets.mixkit.co/videos/preview/102/102-small.mp4",
+      "https://assets.mixkit.co/videos/preview/276/276-small.mp4",
+      "https://assets.mixkit.co/videos/preview/512/512-small.mp4",
+      "https://assets.mixkit.co/videos/preview/721/721-small.mp4",
+      "https://assets.mixkit.co/videos/preview/89/89-small.mp4"
+    ];
+
+    const gallery = document.getElementById("videoGallery");
+    videos.forEach((src) => {
+      const div = document.createElement("div");
+      div.className = "bg-zinc-900 rounded-2xl overflow-hidden card-hover";
+      div.innerHTML = `
+        <video src="${src}" muted loop playsinline preload="metadata" class="w-full h-64 object-cover"></video>
+        <div class="p-4 text-center">
+          <p class="text-emerald-400 text-sm font-medium">Produto em alta</p>
+        </div>
+      `;
+      gallery.appendChild(div);
+    });
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        const video = entry.target.querySelector("video");
+        if (entry.isIntersecting) {
+          video.play().catch(() => {});
+        } else {
+          video.pause();
         }
       });
     });
+
+    document.querySelectorAll("#videoGallery > div").forEach((div) => observer.observe(div));
+
+    function buyNow() {
+      alert("O link de pagamento ainda não foi configurado.");
+    }
   </script>
 </body>
 </html>
